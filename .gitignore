@@ -1,6 +1,9 @@
-# Auxiliares locales
+# Auxiliares locales de diseno (no se publican)
 publicar_perfil.py
 render_logo.py
+render_portada.py
+diag_portada.py
 logo_512.png
 logo_control.png
+portada_linkedin_control.png
 __pycache__/
